@@ -1,0 +1,6 @@
+{
+  "name": "CS2 Tactical Arena",
+  "description": "3D CS2-style tactical multiplayer FPS with realistic grenade physics, buy menu, ranks, free cases & knives, homing drone controller, and secret tactical tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
